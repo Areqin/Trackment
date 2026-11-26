@@ -1,0 +1,17 @@
+debug/addempl.o
+debug/addequip.o
+debug/changeditem.o
+debug/databasehelper.o
+debug/emplrepository.o
+debug/enterid.o
+debug/equiprepository.o
+debug/loginwindow.o
+debug/main.o
+debug/mainwindow.o
+debug/qrc_resource.o
+debug/moc_addempl.o
+debug/moc_addequip.o
+debug/moc_changeditem.o
+debug/moc_enterid.o
+debug/moc_loginwindow.o
+debug/moc_mainwindow.o

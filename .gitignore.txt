@@ -1,0 +1,24 @@
+# Папки сборки Qt
+build-*/
+debug/
+release/
+
+# Файлы, генерируемые Qt и компилятором
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+*.o
+*.obj
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Пользовательские настройки Qt Creator
+*.pro.user
+*.pro.user.*
+
+# Исполняемые файлы и твоя тестовая база данных
+*.exe
+*.dll
+Project.db

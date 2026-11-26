@@ -1,0 +1,17 @@
+release/addempl.o
+release/addequip.o
+release/changeditem.o
+release/databasehelper.o
+release/emplrepository.o
+release/enterid.o
+release/equiprepository.o
+release/loginwindow.o
+release/main.o
+release/mainwindow.o
+release/qrc_resource.o
+release/moc_addempl.o
+release/moc_addequip.o
+release/moc_changeditem.o
+release/moc_enterid.o
+release/moc_loginwindow.o
+release/moc_mainwindow.o
