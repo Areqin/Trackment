@@ -1,24 +1,79 @@
-# Папки сборки Qt
+# === Папки сборки (Build directories) ===
+build/
 build-*/
+cmake-build-*/
+out/
+bin/
+lib/
 debug/
 release/
+Debug/
+Release/
 
-# Файлы, генерируемые Qt и компилятором
-Makefile
-Makefile.Debug
-Makefile.Release
-.qmake.stash
-*.o
-*.obj
-moc_*.cpp
-ui_*.h
-qrc_*.cpp
-
-# Пользовательские настройки Qt Creator
+# === Файлы Qt и Qt Creator ===
 *.pro.user
 *.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*_automoc.cpp
+*_automoc.dir/
+*.qmlc
+*.jsc
+.qmake.stash
+.qmake.cache
+.qtc_clangd/
 
-# Исполняемые файлы и твоя тестовая база данных
-*.exe
+# === CMake ===
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+CMakeUserPresets.json
+
+# === Скомпилированные объектные файлы и библиотеки ===
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.dylib
 *.dll
-Project.db
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.exp
+
+# === Другие IDE и редакторы ===
+.vscode/
+.idea/
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+
+# === Системные файлы (Windows / macOS / Linux) ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.bak
