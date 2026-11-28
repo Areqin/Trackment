@@ -265,7 +265,6 @@ void MainWindow::slot_refreshComboEquip(User &obj)
     window_Item->send_refreshBoxEquip(obj); // СЛОТ КОТОРЫЙ ОБРАЩАЕТСЯ В CHANGEDITEM, КОТОРЫЙ ЗАТЕМ ОН ОБРАЩАЕТСЯ В ENTERID, КОТОРЫЙ ВЫПОЛНЯЕТ РОЛЬ ДОБАВКИ ЛЮДЕЙ В COMBOEQUIP
 }
 
-
 void MainWindow::on_change_empl_btn_clicked()
 {
     /*
