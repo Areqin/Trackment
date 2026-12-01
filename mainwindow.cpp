@@ -56,9 +56,11 @@ MainWindow::MainWindow(QWidget *parent)
     int row = 0;
     EmplRepository repo;
 
+    auto count = arr.size();
+
     if (repo.get_Emp(arr))
     {
-        for (int i = 0; i < arr.size(); ++i)
+        for (int i = 0; i < count; ++i)
         {
             ui->tableEmpl->insertRow(row);
 
@@ -154,14 +156,10 @@ void MainWindow::on_refresh_btn_clicked() // фукнция-слот для об
     QVector<User> arr;
     EmplRepository repo;
     repo.get_Emp(arr);
+    auto count = arr.size(); // count нужна для того, чтобы постоянно не вычислять в цикле
+    ui->tableEmpl->setRowCount(0); // удаление всех строк убрал ui->tableEmpl->clearContents();, который вызывал зависания
 
-    for (int i = arr.size(); i >= 0; --i)
-    {
-        ui->tableEmpl->clearContents();
-        ui->tableEmpl->removeRow(i); // удаляю все строки, чтобы по новой их добавлять, дабы избежать ошибок при множественном нажатии на эту кнопку
-    }
-
-    for (int i = 0; i < arr.size(); ++i)
+    for (int i = 0; i < count; ++i)
     {
         ui->tableEmpl->insertRow(i);
 
