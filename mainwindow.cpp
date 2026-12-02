@@ -56,10 +56,11 @@ MainWindow::MainWindow(QWidget *parent)
     int row = 0;
     EmplRepository repo;
 
-    auto count = arr.size();
+    auto count = 0;
 
     if (repo.get_Emp(arr))
     {
+        count = arr.size();
         for (int i = 0; i < count; ++i)
         {
             ui->tableEmpl->insertRow(row);
