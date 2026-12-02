@@ -33,7 +33,9 @@ CMakeCache.txt
 CMakeFiles/
 CMakeScripts/
 Testing/
+Makefile.Debug
 Makefile
+Makefile.Release
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json

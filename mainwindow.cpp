@@ -15,6 +15,7 @@ MainWindow::MainWindow(QWidget *parent)
 
     QString style = R"(
     QPushButton {
+
         background-color: #008CBA;
         color: white;
         border-radius: 4px;
