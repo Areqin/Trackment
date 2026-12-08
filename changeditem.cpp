@@ -4,7 +4,6 @@
 #include "ui_changeditem.h"
 #include <QString>
 #include <QMessageBox>
-#include "enterid.h"
 
 ChangedItem::ChangedItem(QWidget *parent) // КОНСТРУКТОР, ЗДЕСЬ ЗАПОЛНЯЕМ ТАБЛИЦУ ПРИ ОТКРЫТИИ СПИСКА ОБОРУДОВАНИЯ И КОННЕКТИМ СИГНАЛЫ-СЛОТЫ ГОТОВ ПОД SQLITE
     : QDialog(parent)
