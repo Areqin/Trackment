@@ -1,5 +1,5 @@
-#ifndef ENTERID_H
-#define ENTERID_H
+#ifndef SELECTEMPLDIALOG_H
+#define SELECTEMPLDIALOG_H
 
 #include "emplrepository.h"
 #include <QDialog>
@@ -29,4 +29,4 @@ public slots:
     void slot_fefresh(User &obj);
 };
 
-#endif // ENTERID_H
+#endif // SELECTEMPLDIALOG_H

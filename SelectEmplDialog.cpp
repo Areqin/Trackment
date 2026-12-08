@@ -1,7 +1,7 @@
-#include "enterid.h"
+#include "SelectEmplDialog.h"
 #include "emplrepository.h"
 #include "QSqlQuery"
-#include "ui_enterid.h"
+#include "ui_SelectEmplDialog.h"
 #include <QMessageBox>
 
 EnterID::EnterID(QWidget *parent) // конструктор в котором добавляю предметы в комбобокс
@@ -24,7 +24,8 @@ EnterID::EnterID(QWidget *parent) // конструктор в котором д
         ui->comboEmpl->addItem(description_emp);
     }
 
-    ui->comboEmpl->setLineEdit(ui->line_combo);
+    // ui->comboEmpl->setLineEdit(ui->line_combo);
+    ui->comboEmpl->setEditable(true); // делаю предмет в комбобоксе редактируемый, ЧТОБЫ В ДАЛЬНЕЙШЕМ СДЕЛАТЬ ПОИСК?! ТАК КАК ЛИСТАТЬ НЕ УДОБНО
 }
 
 EnterID::~EnterID()

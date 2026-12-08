@@ -49,9 +49,6 @@
       <widget class="QComboBox" name="comboEmpl"/>
      </item>
      <item>
-      <widget class="QLineEdit" name="line_combo"/>
-     </item>
-     <item>
       <widget class="QPushButton" name="close_btn">
        <property name="text">
         <string>Сохранить</string>
