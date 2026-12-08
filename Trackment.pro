@@ -8,33 +8,33 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
+    SelectEmplDialog.cpp \
     addempl.cpp \
     addequip.cpp \
     changeditem.cpp \
     databasehelper.cpp \
     emplrepository.cpp \
-    enterid.cpp \
     equiprepository.cpp \
     loginwindow.cpp \
     main.cpp \
     mainwindow.cpp
 
 HEADERS += \
+    SelectEmplDialog.h \
     addempl.h \
     addequip.h \
     changeditem.h \
     databasehelper.h \
     emplrepository.h \
-    enterid.h \
     equiprepository.h \
     loginwindow.h \
     mainwindow.h
 
 FORMS += \
+    SelectEmplDialog.ui \
     addempl.ui \
     addequip.ui \
     changeditem.ui \
-    enterid.ui \
     loginwindow.ui \
     mainwindow.ui
 

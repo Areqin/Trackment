@@ -5,7 +5,7 @@
 #include <QCheckBox>
 #include "addequip.h"
 #include "emplrepository.h"
-#include "enterid.h"
+#include "SelectEmplDialog.h"
 #include "qsqldatabase.h"
 
 namespace Ui {

@@ -10,7 +10,7 @@
 #include <QMessageBox>
 #include "changeditem.h"
 #include "emplrepository.h"
-#include "enterid.h"
+#include "SelectEmplDialog.h"
 
 
 QT_BEGIN_NAMESPACE
