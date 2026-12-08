@@ -104,27 +104,27 @@ void EquipRepository::get_Equip(Equip &equip, QString sn) // метод для �
 
     if (query.next()) // проверка наличия результата
     {
-        equip.type = query.value(1).toString();
-        equip.model = query.value(2).toString();
-        equip.sn = query.value(3).toString();
-        equip.company = query.value(4).toString();
-        if (query.value(5).toInt() <= 0)
-            ;
+        equip.type = query.value(1).toString(); // получение типа оборудования
+        equip.model = query.value(2).toString(); // получение модели оборудования
+        equip.sn = query.value(3).toString(); // запись в поле объекта серийника
+        equip.company = query.value(4).toString(); // получение компанию оборудования
+        if (query.value(5).toInt() <= 0) // и получение уникального id
+            return;
         else
             equip.id_emp = query.value(5).toInt();
     }
 }
 
-void EquipRepository::link_id(QString sn, QString id) // метод для привязки id к сотрудника в БД
+void EquipRepository::link_id(QString sn, QString id) // метод для привязки id оборудования к сотрудника в БД
 {
-    QSqlDatabase db = DatabaseHelper::get_instance().db();
-    QSqlQuery query(db);
+    QSqlDatabase db = DatabaseHelper::get_instance().db(); // инициализация БД к созданной
+    QSqlQuery query(db); // объявление объекта и передача в конструктор БД
 
-    query.prepare("UPDATE equipment SET id_empl = :i WHERE sn = :s");
-    query.bindValue(":i", id.toInt());
+    query.prepare("UPDATE equipment SET id_empl = :i WHERE sn = :s"); // подготавливаем запрос, который привязывает id оборудования к id сотрудника, путём поиска серийника
+    query.bindValue(":i", id.toInt()); // биндим значения
     query.bindValue(":s", sn);
 
-    if (!query.exec())
+    if (!query.exec()) // исполняем запрос
     {
         return;
     }
@@ -132,8 +132,8 @@ void EquipRepository::link_id(QString sn, QString id) // метод для пр�
 
 void EquipRepository::unlink_id(QString n, QString sn) // метод который отвязывает id от оборудования
 {
-    QSqlDatabase db = DatabaseHelper::get_instance().db();
-    QSqlQuery query(db);
+    QSqlDatabase db = DatabaseHelper::get_instance().db(); // инициализация БД к созданной
+    QSqlQuery query(db); // объявление объекта и передача в конструктор БД
 
     query.prepare("UPDATE equipment SET id_empl = :n WHERE sn = :s");
     query.bindValue(":n", n);
